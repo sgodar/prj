@@ -1,0 +1,13 @@
+flask==3.1.0
+flask-cors==5.0.1
+flask-pymongo==2.3.0
+pymongo==4.11.3
+python-dotenv==1.1.0
+spacy==3.8.4
+transformers==4.48.1
+torch==2.6.0
+sentence-transformers==3.4.1
+scikit-learn==1.6.1
+PyPDF2==3.0.1
+python-docx==1.1.2
+gunicorn==23.0.0
